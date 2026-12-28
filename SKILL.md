@@ -176,4 +176,3 @@ metadata:
 
 - [references/patterns.md](references/patterns.md) — 完整特征库：8 条预防性写作规则 + 16 条特征详解与改写示范 + 量化硬上限 + 不工作的方法 + 文体标定
 - [references/examples.md](references/examples.md) — 整段改写前后对照
-- [references/design-notes.md](references/design-notes.md) — 设计出处、取舍记录与版本沿革
