@@ -39,7 +39,7 @@ git clone https://github.com/iceapple1001/renyan.git ~/.workbuddy/skills/renyan
 
 - **不承诺具体检测数字**。不同平台差异极大（同篇知网 35%、万方 12% 属正常），算法随时更新。
 - **10% 左右是中文学术语体的下限**。要求降到 5% 以下时本 skill 会劝退——低于 10% 通常已经不像论文。
-- 不编造事实、数据或文献。设计取舍与来源见 [`references/design-notes.md`](references/design-notes.md)。
+- 不编造事实、数据或文献。
 
 ## 文件结构
 
@@ -48,7 +48,6 @@ SKILL.md                  主体（v0.3.0）
 references/
   patterns.md             8 条预防写作规则 + 16 条特征详解 + 别动清单 + 版本沿革
   examples.md             整段改写前后对照
-  design-notes.md         设计出处、取舍记录、来源勘误
 ```
 
 ## 相关
